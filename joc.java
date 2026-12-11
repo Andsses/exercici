@@ -26,7 +26,7 @@ public class joc {
          * 
          * 6. Que mostri la quantitat de intents que ha fet.
          */
-        Scanner sc = new Scanner(System.in);
+        Scanner scan = new Scanner(System.in);
         String[][] matriu = new String[4][4];
         int vaixell = (int) (Math.random() * 16) + 1;
 
@@ -59,7 +59,7 @@ public class joc {
             // 4]);
 
             System.out.print("Escriu la coordenade: ");
-            coordenada = sc.nextLine();
+            coordenada = scan.nextLine();
             if (coordenada.length() == 2 && coordenada.toUpperCase().charAt(0) == taule[vaixell / 4]
                     && coordenada.toUpperCase().charAt(1) == taule[(vaixell % 4) + 4]) {
                 System.out.println(
@@ -85,7 +85,7 @@ public class joc {
                 intents++;
             }
         } while (bucle);
-        sc.close();
+        scan.close();
         System.out.println("Gracies per jugar al joc dels vaixells!");
     }
 }
