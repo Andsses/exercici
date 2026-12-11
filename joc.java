@@ -1,4 +1,3 @@
-import java.util.Arrays;
 import java.util.Scanner;
 
 public class joc {
@@ -28,7 +27,7 @@ public class joc {
          */
         Scanner scan = new Scanner(System.in);
         String[][] matriu = new String[4][4];
-        int vaixell = (int) (Math.random() * 16) + 1;
+        int titanic = (int) (Math.random() * 16) + 1;
 
         for (int j = 0; j < matriu.length; j++) {
             for (int i = 0; i < matriu.length; i++) {
@@ -55,15 +54,15 @@ public class joc {
                 System.out.println(taule[j + 4]);
             }
 
-            // System.out.println("Vaixell: " + taule[vaixell / 4] + taule[(vaixell % 4) +
+            // System.out.println("Vaixell: " + taule[titanic / 4] + taule[(titanic % 4) +
             // 4]);
 
             System.out.print("Escriu la coordenade: ");
-            coordenada = scan.nextLine();
-            if (coordenada.length() == 2 && coordenada.toUpperCase().charAt(0) == taule[vaixell / 4]
-                    && coordenada.toUpperCase().charAt(1) == taule[(vaixell % 4) + 4]) {
+            coordenada = sc.nextLine();
+            if (coordenada.length() == 2 && coordenada.toUpperCase().charAt(0) == taule[titanic / 4]
+                    && coordenada.toUpperCase().charAt(1) == taule[(titanic % 4) + 4]) {
                 System.out.println(
-                        "TOCAT i ENFONSAT posició del vaixell: " + taule[vaixell / 4] + taule[(vaixell % 4) + 4]
+                        "TOCAT i ENFONSAT posició del vaixell: " + taule[titanic / 4] + taule[(titanic % 4) + 4]
                                 + " intents: " + intents);
                 bucle = false;
                 break;
