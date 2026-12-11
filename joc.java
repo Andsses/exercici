@@ -58,7 +58,7 @@ public class joc {
             // 4]);
 
             System.out.print("Escriu la coordenade: ");
-            coordenada = sc.nextLine();
+            coordenada = scan.nextLine();
             if (coordenada.length() == 2 && coordenada.toUpperCase().charAt(0) == taule[titanic / 4]
                     && coordenada.toUpperCase().charAt(1) == taule[(titanic % 4) + 4]) {
                 System.out.println(
@@ -71,12 +71,12 @@ public class joc {
                 if (coordenada.length() == 2) {
                     int a = 0;
                     int b = 0;
-                    for (int i = 0; i < 4; i++) {
-                        if (coordenada.toUpperCase().charAt(1) == taule[i + 4]) {
-                            a = i;
+                    for (int d = 0; d < 4; d++) {
+                        if (coordenada.toUpperCase().charAt(1) == taule[d + 4]) {
+                            a = d;
                         }
-                        if (coordenada.toUpperCase().charAt(0) == taule[i]) {
-                            b = i;
+                        if (coordenada.toUpperCase().charAt(0) == taule[d]) {
+                            b = d;
                         }
                     }
                     matriu[a][b] = "A";
