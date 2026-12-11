@@ -86,5 +86,6 @@ public class joc {
             }
         } while (bucle);
         sc.close();
+        System.out.println("Gracies per jugar al joc dels vaixells!");
     }
 }
