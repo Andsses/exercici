@@ -2,10 +2,10 @@ import java.util.Scanner;
 
 public class joc {
     public static void main(String[] args) {
-        exe1();
+        exe2();
     }
 
-    public static void exe1() {
+    public static void exe2() {
         /*
          * 1.
          * Pinta un taulell de 4 x 4.
@@ -25,7 +25,7 @@ public class joc {
          * 
          * 6. Que mostri la quantitat de intents que ha fet.
          */
-        Scanner sc = new Scanner(System.in);
+        Scanner scan = new Scanner(System.in);
         String[][] matriu = new String[4][4];
         int titanic = (int) (Math.random() * 16) + 1;
 
@@ -84,6 +84,7 @@ public class joc {
                 intents++;
             }
         } while (bucle);
-        sc.close();
+        scan.close();
+        System.out.println("Gracies per jugar al joc dels vaixells!");
     }
 }
